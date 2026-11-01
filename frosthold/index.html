@@ -55,9 +55,9 @@
        data-en="A strategy survival game in a frozen world: build your village around the generator, train your army, gather heroes and build your alliance to survive the great storm.">
        لعبة استراتيجية للبقاء في عالم متجمد: ابنِ قريتك حول المولّد، درّب جيشك، اجمع الأبطال، وابنِ تحالفك لتنجو من العاصفة الكبرى.</p>
     <div class="cta">
-      <a class="btn play" href="#" aria-disabled="true">
+      <a class="btn play" href="https://play.google.com/store/apps/details?id=games.voltx.frosthold" target="_blank" rel="noopener">
         <span class="play-ico" aria-hidden="true">▶</span>
-        <span><small data-ar="قريباً على" data-en="Coming soon on">قريباً على</small><b>Google Play</b></span>
+        <span><small data-ar="حمّلها الآن من" data-en="Get it on">حمّلها الآن من</small><b>Google Play</b></span>
       </a>
       <a class="btn ghost" href="#game" data-ar="اكتشف اللعبة" data-en="Discover the game">اكتشف اللعبة</a>
     </div>
@@ -134,7 +134,7 @@
       <figure class="hero-card"><img src="../assets/hero-beast.png" alt=""><figcaption><b data-ar="بيورن" data-en="Bjorn">بيورن</b><span data-ar="وحش الرونيات" data-en="Rune Beast">وحش الرونيات</span></figcaption></figure>
       <figure class="hero-card"><img src="../assets/hero-rogue.png" alt=""><figcaption><b data-ar="ليث" data-en="Laith">ليث</b><span data-ar="ظل العاصفة" data-en="Storm Shadow">ظل العاصفة</span></figcaption></figure>
       <figure class="hero-card"><img src="../assets/hero-priestess.png" alt=""><figcaption><b data-ar="ريم" data-en="Reem">ريم</b><span data-ar="كاهنة اللهب" data-en="Flame Priestess">كاهنة اللهب</span></figcaption></figure>
-      <figure class="hero-card"><img src="../assets/hero-goblin.png" alt=""><figcaption><b data-ar="نيكو" data-en="Niko">نيكو</b><span data-ar="المخترع الصغير" data-en="Little Inventor">المخترع الصغير</span></figcaption></figure>
+      <figure class="hero-card"><img src="../assets/hero-goblin.png" alt=""><figcaption><b data-ar="نايكو" data-en="Naiko">نايكو</b><span data-ar="المخترع الصغير" data-en="Little Inventor">المخترع الصغير</span></figcaption></figure>
       <figure class="hero-card"><img src="../assets/hero-witch.png" alt=""><figcaption><b data-ar="يوكا" data-en="Yuka">يوكا</b><span data-ar="ساحرة الشتاء" data-en="Winter Witch">ساحرة الشتاء</span></figcaption></figure>
     </div>
   </div>
@@ -253,7 +253,7 @@
   btn.addEventListener('click', function () {
     apply(document.documentElement.lang === 'ar' ? 'en' : 'ar');
   });
-  // The Play button stays inactive until the game is on Google Play
+  // The Play button opens the game on Google Play (inactive only if marked aria-disabled)
   var play = document.querySelector('.btn.play');
   play.addEventListener('click', function (e) { if (play.getAttribute('aria-disabled') === 'true') { e.preventDefault(); } });
 })();
