@@ -1,4 +1,7 @@
 {
-  "android": 20,
-  "name": "1.0.2"
+  "android": 29,
+  "name": "1.0.3",
+  "codes": [
+    { "id": "discord", "h": "a77fc0cfed16115c55fad66235988b392dc483db", "gems": 500 }
+  ]
 }
